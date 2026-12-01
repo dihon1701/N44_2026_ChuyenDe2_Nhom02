@@ -29,7 +29,7 @@ Kèm theo: `bo_test_waterfill.zip` gồm 8 cặp `input_k.txt` / `output_k.txt` 
   (dòng 1: C với 6 chữ số thập phân; dòng 2: x₁ … x_L).
 - Chạy notebook: mở trên Google Colab, chạy từ trên xuống. Notebook AI nên bật GPU (Runtime → Change runtime type).
 
-## Chú ý
+## Lưu ý
 Dự án được xây dựng từ ý tưởng của bài báo "Practical Algorithms for a Family of Waterfilling Solutions" (D. P. Palomar và J. R. Fonollosa, IEEE Transactions on Signal Processing, 2005) về thuật toán water-filling chính xác, cùng bài toán water-filling trong Example 5.2 của sách Convex Optimization (S. Boyd và L. Vandenberghe). Phần thử nghiệm mạng neural tham khảo thêm kỹ thuật chiếu lên simplex của Duchi và cộng sự (2008), Condat (2016) và lớp sparsemax của Martins và Astudillo (2016).
 
 ## Tài liệu tham khảo 
